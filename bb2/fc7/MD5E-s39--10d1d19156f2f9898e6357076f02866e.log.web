@@ -1,0 +1,4 @@
+1779601563s 1 https://dandiarchive.s3.amazonaws.com/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/extensions/template_metrics/metrics/num_negative_peaks/0?versionId=itKxNBvziAxhsr4WIjn1dCTI5m1R3rLD
+1779601563s 1 https://api.dandiarchive.org/api/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/files?prefix=extensions%2Ftemplate_metrics%2Fmetrics%2Fnum_negative_peaks%2F0&download=true
+1779601563s 1 https://dandiarchive.s3.amazonaws.com/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/extensions/template_metrics/metrics/num_positive_peaks/0?versionId=mpXU4n4htw2jnEoMhm2.9TniLGwUNvas
+1779601563s 1 https://api.dandiarchive.org/api/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/files?prefix=extensions%2Ftemplate_metrics%2Fmetrics%2Fnum_positive_peaks%2F0&download=true

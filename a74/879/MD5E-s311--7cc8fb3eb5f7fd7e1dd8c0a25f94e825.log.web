@@ -1,0 +1,12 @@
+1779601563s 1 https://dandiarchive.s3.amazonaws.com/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/extensions/quality_metrics/metrics/index/.zarray?versionId=YVJe1O3ci.8oqoO__h7CQNS.wr_jVXuf
+1779601563s 1 https://api.dandiarchive.org/api/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/files?prefix=extensions%2Fquality_metrics%2Fmetrics%2Findex%2F.zarray&download=true
+1779601563s 1 https://dandiarchive.s3.amazonaws.com/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/extensions/quality_metrics/metrics/num_spikes/.zarray?versionId=KDpakFD9V0mBiNdOfmtWwT7uH0B1R5cV
+1779601563s 1 https://api.dandiarchive.org/api/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/files?prefix=extensions%2Fquality_metrics%2Fmetrics%2Fnum_spikes%2F.zarray&download=true
+1779601563s 1 https://dandiarchive.s3.amazonaws.com/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/extensions/template_metrics/metrics/index/.zarray?versionId=6FD55oKoR4w3dzK1k.3qoJonK4aX8X35
+1779601563s 1 https://api.dandiarchive.org/api/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/files?prefix=extensions%2Ftemplate_metrics%2Fmetrics%2Findex%2F.zarray&download=true
+1779601563s 1 https://dandiarchive.s3.amazonaws.com/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/extensions/template_metrics/metrics/num_negative_peaks/.zarray?versionId=jB0CaoRzWI3LfRIXkCbKATtut7DEClGb
+1779601563s 1 https://api.dandiarchive.org/api/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/files?prefix=extensions%2Ftemplate_metrics%2Fmetrics%2Fnum_negative_peaks%2F.zarray&download=true
+1779601563s 1 https://dandiarchive.s3.amazonaws.com/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/extensions/template_metrics/metrics/num_positive_peaks/.zarray?versionId=R5UScH1ZeDx1eMtpxAJhYQ4e2FBN91tk
+1779601563s 1 https://api.dandiarchive.org/api/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/files?prefix=extensions%2Ftemplate_metrics%2Fmetrics%2Fnum_positive_peaks%2F.zarray&download=true
+1779601563s 1 https://dandiarchive.s3.amazonaws.com/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/extensions/template_metrics/metrics/spread/.zarray?versionId=oyNiYqEGQmhChp_rIzp6TxllQtyUhZVp
+1779601563s 1 https://api.dandiarchive.org/api/zarr/abf99a89-f1bd-4418-a18c-0de51ef9a12e/files?prefix=extensions%2Ftemplate_metrics%2Fmetrics%2Fspread%2F.zarray&download=true
